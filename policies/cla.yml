@@ -121,6 +121,7 @@ configuration:
          - acc-cgpu-onboarding-release-app[bot]
          - acn-remediation-agent[bot]
          - agent-space-coreai[bot]
+         - acn-automation[bot]
       prohibitedCompanies:
          - msft
       autoSignMsftEmployee: true
